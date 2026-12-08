@@ -13,3 +13,4 @@ extra:
 nav:
   - Главная: index.md
   - Результаты: results.md
+  - Дайджест: digest.md
